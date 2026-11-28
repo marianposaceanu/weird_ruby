@@ -1,7 +1,7 @@
 # PostgreSQL. Versions 9.3 and up are supported.
 #
 # Configure Using Gemfile
-# gem "activerecord-jdbcpostgresql-adapter"
+# gem "activerecord-jdbc-adapter" with gem "jdbc-postgres"
 #
 default: &default
   adapter: postgresql
